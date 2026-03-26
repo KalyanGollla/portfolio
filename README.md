@@ -31,7 +31,7 @@
 
 <header>
     <h1>Golla Kalyan Raju</h1>
-    <p>Fresher | Data Analyst | Software Developer</p>
+    <p>Fresher | Fullstack Developer</p>
 </header>
 
 <section>
@@ -50,7 +50,13 @@
         <li>Excel</li>
         <li>Python (Basic)</li>
         <li>ASP.NET</li>
-        <li>Firebase</li>
+        <li>rest Api</li>
+        <li>microservises</li>
+        <li>c#</li>
+        <li>html/css</li>
+        <li>mvc</li>
+        <li>vscode,git,github</li>
+        <li> Problem-Solving, Communication, Teamwork, Creativity., Time Management, Team Collaboration.</li>
     </ul>
 </section>
 
@@ -89,7 +95,7 @@
     <h2>Contact</h2>
     <p>Email: gollakalyanraj44@gmail.com</p>
     <p>Phone: +91-9505976378</p>
-    <p>LinkedIn: your-link</p>
+    <p>LinkedIn: https://www.linkedin.com/in/golla-kalyan-raju-988530271</p>
 </section>
 
 </body>
